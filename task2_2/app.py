@@ -1,0 +1,17 @@
+from fastapi import FastAPI
+
+from task2_2.models import Feedback
+
+my_app = FastAPI()
+
+feedbacks = []
+
+@my_app.post("/feedback")
+async def feedback(feedback: Feedback):
+    new_feedback = Feedback(
+        name=feedback.name,
+        message=feedback.message
+    )
+
+    feedbacks.append(new_feedback)
+    return {"message" : f"Спасибо, {feedback.name}! Ваш отзыв сохранён"}
