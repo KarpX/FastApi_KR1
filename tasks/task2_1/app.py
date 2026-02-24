@@ -1,6 +1,6 @@
 from fastapi import FastAPI
 
-from task2_1.models import Feedback
+from tasks.task2_1.models import Feedback
 
 my_app = FastAPI()
 

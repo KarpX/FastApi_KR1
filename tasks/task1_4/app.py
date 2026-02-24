@@ -1,8 +1,6 @@
-from starlette.responses import JSONResponse
-
 from fastapi import FastAPI
 
-from task1_4.models import User
+from tasks.task1_4.models import User
 
 user = User(
     id=1,

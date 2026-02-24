@@ -1,6 +1,6 @@
 from fastapi import FastAPI
 
-from task1_5.models import User
+from tasks.task1_5.models import User
 
 my_app = FastAPI()
 
